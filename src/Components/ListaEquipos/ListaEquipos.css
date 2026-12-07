@@ -1,0 +1,51 @@
+#listaEquipos{
+    flex: 1 1 560px;
+    padding: 20px;
+    border: 1px solid #c7d2df;
+    border-radius: 10px;
+    background-color: white;
+    overflow-x: auto;
+    h2{
+        margin-bottom: 15px;
+        color: #0f3d5e;
+    }
+    table{
+        width: 100%;
+        border-collapse: collapse;
+        th, td{
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        th{
+            background-color: #e3ecf5;
+            color: #0f3d5e;
+        }
+        .seleccionado td{
+            background-color: #fff7e0;
+        }
+        .disponible{
+            color: #15803d;
+            font-weight: bold;
+        }
+        .ocupado{
+            color: #b91c1c;
+            font-weight: bold;
+        }
+        button{
+            padding: 8px 12px;
+            border: none;
+            border-radius: 5px;
+            background-color: #0f3d5e;
+            color: white;
+            cursor: pointer;
+        }
+        button:hover{
+            background-color: #1d5a87;
+        }
+        button:disabled{
+            background-color: #9ca3af;
+            cursor: not-allowed;
+        }
+    }
+}
