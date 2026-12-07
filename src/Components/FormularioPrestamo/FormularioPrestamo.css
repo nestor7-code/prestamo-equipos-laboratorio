@@ -1,0 +1,44 @@
+#formularioPrestamo{
+    flex: 1 1 320px;
+    padding: 20px;
+    border: 1px solid #c7d2df;
+    border-radius: 10px;
+    background-color: white;
+    h2{
+        margin-bottom: 15px;
+        color: #0f3d5e;
+    }
+    form{
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        #equipoSeleccionado{
+            padding: 12px;
+            border-radius: 8px;
+            background-color: #e3ecf5;
+            h3{
+                margin: 4px 0;
+            }
+        }
+        input{
+            padding: 10px;
+            border: 1px solid #9ca3af;
+            border-radius: 5px;
+        }
+        button{
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            background-color: #0f3d5e;
+            color: white;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+        button:hover{
+            background-color: #1d5a87;
+        }
+    }
+    #vacio{
+        color: #6b7280;
+    }
+}
